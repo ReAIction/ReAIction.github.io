@@ -73,3 +73,9 @@
  .chapternav,.module-nav,.choices,.p-solutions .specplate,.teamstory .lead{position:static}
  .chapter,.chapter details,.p-technology :is(.module,.scenario,#engine,#deploy){scroll-margin-top:0}
 }
+
+/* Chinese lockup: ReAIction stays the logo; 衍化智能 sits beside it behind a hairline. Chinese pages only. */
+.brand-zh{display:inline-flex;align-items:center;margin-left:4px;padding-left:12px;border-left:1px solid var(--hair);height:.9em;font-size:.6em;font-weight:500;letter-spacing:.06em;color:var(--grey);white-space:nowrap}
+footer .brand-zh{font-size:.64em;color:inherit;opacity:.78;border-left-color:#ffffff4d}
+@media(max-width:900px){.brand-zh{margin-left:2px;padding-left:9px}}
+@media(max-width:359px){header .brand-zh{display:none}}
