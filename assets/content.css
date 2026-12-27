@@ -82,3 +82,4 @@ footer .brand-zh{font-size:.64em;color:inherit;opacity:.78;border-left-color:#ff
 /* Chinese pages: the footer signature carries the Chinese name under the wordmark. */
 .sig-name{display:flex;flex-direction:column;font-weight:inherit}
 .sig-name em{font-style:normal;font-size:.2em;font-weight:500;letter-spacing:.42em;line-height:1.2;color:#b0c5e1;margin:.15em 0 0 .12em}
+.brand-zh,.sig-name em{font-family:"PingFang SC","Microsoft Yahei",sans-serif}
