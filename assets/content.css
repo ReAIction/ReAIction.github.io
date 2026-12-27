@@ -1,0 +1,75 @@
+@media(min-width:901px) and (max-width:1120px){
+ header nav{gap:16px;font-size:14px}header .brand{font-size:21px}header .tools{gap:12px}
+}
+.welcome{padding-top:clamp(64px,7vw,125px)}
+.welcome h2{font-size:clamp(44px,4.8vw,82px)}
+.chapternav{position:sticky;top:80px;background:#fff;z-index:9;box-shadow:0 1px 0 #ced9ea}
+.chapternav .wrap{display:flex;gap:4vw}
+.chapternav a{padding:20px 0;font-size:clamp(15px,1.3vw,21px);border-bottom:2px solid transparent}
+.chapternav a[aria-current]{border-color:var(--blue)}
+.chapter,.chapter details,.p-technology .directory{scroll-margin-top:82px}
+.chapter>.wrap{display:grid;grid-template-columns:48% 45%;gap:7%;align-items:start}
+.chapter-photo{position:sticky;top:clamp(175px,24vh,300px)}
+.chapter-photo small{display:block;margin-top:18px}
+.chapter-text h3{font-size:clamp(42px,4.5vw,80px);margin-bottom:32px}
+.chapter-text h4{font-size:clamp(22px,1.9vw,34px);line-height:1.24;letter-spacing:-.03em;font-weight:500;margin:0}
+.chapter-text details p{font-size:clamp(16px,1.2vw,20px);margin:12px 0 20px}
+.chapter-text summary{padding:18px 0;font-size:clamp(19px,1.65vw,26px)}
+.chapter-text details small,.phases+div small{display:block;margin-bottom:24px;color:var(--blue)}
+.chapter-text details h4{margin-top:10px}
+.chapter-text .line{margin-top:34px}
+.ch0{background:#f1f6fc}
+.ch1{background:#041536;color:white}
+.ch1 .chapter-photo{grid-area:1/2}
+.ch1 .wrap{grid-template-columns:45% 48%}
+.ch1 .chapter-text p{color:#d5e5fb}
+.ch1 small,.ch1 .line,.ch1 .phases+div small{color:#99dbff}
+.phases{display:flex;gap:clamp(18px,2.4vw,36px);border-bottom:1px solid #8da1bf66;margin-bottom:32px}
+.phases button{padding:13px 0;border-bottom:2px solid transparent}
+.phases button{color:#c3d6f1}
+.phases button[aria-pressed=true],.phases button:hover{color:#9fe0ff;border-color:#9fe0ff}
+.ch1 article{min-height:195px}
+.labpath{list-style:none;padding:0;counter-reset:stage}
+.labpath li{counter-increment:stage;position:relative;padding-left:52px;padding-top:16px;border-top:1px solid var(--hair)}
+.labpath li:before{content:counter(stage,decimal-leading-zero);position:absolute;left:0;top:21px;font:14px Menlo,monospace;color:var(--blue)}
+.labpath b{font-size:21px;font-weight:500}
+.labpath p{margin-top:6px}
+.directory{display:grid;grid-template-columns:40% 54%;gap:6%}
+.directory h2{font-size:clamp(42px,4.5vw,76px)}
+.directory .line{display:flex;width:100%;margin:0;padding:16px 0;border-color:var(--hair);justify-content:space-between;font-size:clamp(18px,1.45vw,24px);color:var(--ink)}
+.directory .line:hover{color:var(--blue);padding-left:8px}
+.directory .line i{color:var(--blue)}
+@media(min-width:901px) and (max-height:680px){.chapter-photo{position:static}}
+@media(max-width:900px){
+ .chapternav{top:65px}.chapternav .wrap{display:grid;grid-template-columns:repeat(3,1fr);gap:10px}
+ .chapternav a{padding:13px 0;font-size:clamp(12px,3.25vw,16px);line-height:1.4;overflow-wrap:anywhere}
+ .chapternav a:lang(zh){font-size:14px}
+ .chapter>.wrap,.directory{grid-template-columns:1fr;gap:32px}
+ .chapter-photo{position:static}.ch1 .chapter-photo{grid-area:auto}
+ .chapter-text h3{margin-bottom:22px}
+ .chapter,.chapter details{scroll-margin-top:66px}
+ .phases{font-size:14px}.labpath li{padding-left:38px}
+ .ch1 article{min-height:0}
+}
+@media(prefers-reduced-motion:no-preference){.ch1 article:not([hidden]){animation:appear .38s ease-out}}
+.chapter-text details summary small{margin:0 0 0 auto;color:#526885;letter-spacing:0}
+.chapter-text summary i{margin-left:0}
+.ch2 .chapter-text .line{margin:20px 20px 0 0;display:inline-flex}
+@media(max-width:420px){.chapter-text summary{gap:8px;font-size:17px}.chapter-text summary small{font-size:11px}}
+
+/* Keep controls reachable on narrow and short displays. */
+.choices button:hover i{transform:translateX(3px)}
+.p-solutions .strip{grid-template-columns:repeat(5,minmax(0,1fr))}
+.strip button{min-width:0}
+.strip span,.choices button,.chapter-text summary{overflow-wrap:anywhere;text-wrap:pretty}
+.chapter-text summary small{flex-shrink:0}
+.contact output:focus-visible{outline:2px solid var(--blue);outline-offset:5px}
+@media(max-width:900px){
+ header .language,#toggle{display:inline-flex;align-items:center;justify-content:center;min-height:44px;min-width:44px}
+ .contact select,.scenario select{font-size:16px}
+ .strip span{min-height:4.7em}
+}
+@media(max-height:520px){
+ .chapternav,.module-nav,.choices,.p-solutions .specplate,.teamstory .lead{position:static}
+ .chapter,.chapter details,.p-technology :is(.module,.scenario,#engine,#deploy){scroll-margin-top:0}
+}
