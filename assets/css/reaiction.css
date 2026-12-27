@@ -1639,7 +1639,7 @@ main::before {
 html.is-lerping { scroll-behavior: auto; }
 
 /* ---------- The Chinese name ---------------------------------------------
-   反衍 is the company's Chinese name. In Chinese the lockup carries both: the
+   衍化智能 is the company's Chinese name. In Chinese the lockup carries both: the
    wordmark stays the logo, and the name sits beside it behind a hairline. The
    link's aria-label already names both, so the span itself is decorative to a
    screen reader. */
@@ -1652,7 +1652,7 @@ html.is-lerping { scroll-behavior: auto; }
 }
 [data-lang="zh"] .footer__top .brand__zh { font-size: 1.0625rem; }
 /* On the narrowest phones the bar has no room for it; the footer still does. */
-/* Measured: mark 20 + gap 9 + wordmark 73 + rule 10 + 反衍 45 = 157, and the
+/* Measured: mark 20 + gap 9 + wordmark 73 + rule 10 + 衍化智能 45 = 157, and the
    switch and the burger take 150. It fits on a 375 phone; only the 320
    class of device is genuinely out of room. Hiding the Chinese name at
    430 hid it on every phone there is. */
