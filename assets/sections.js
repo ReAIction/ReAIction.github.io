@@ -60,7 +60,7 @@
    pharma:['Impurity limit','Required solid form','Check impurity profile and crystal form','杂质限度','目标晶型','核对杂质谱和晶型'],
    electronic:['Batch consistency','Allowed contamination','Compare batches on the same wafer process','批次一致性','污染物限值','在相同晶圆工艺下比较不同批次'],
    thermal:['Peak device temperature','Pump power limit','Repeat the same thermal cycle','器件峰值温度','泵功率上限','重复相同的热循环'],
-   other:['Target property','Operating limits','Measurement method','目标性质','使用条件','测量方法']
+   other:['Project or partnership goal','Scope, cost or timing','How to assess the outcome','项目或合作目标','范围、成本或时间','如何评估合作成果']
   }
   function show(){
    const group=hints[field.value]||hints.other
